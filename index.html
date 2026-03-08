@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D SPH Fluid Simulation</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Import map for local dependencies -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "./vendor/three/build/three.module.js",
+                "three/addons/": "./vendor/three/examples/jsm/",
+                "lil-gui": "./vendor/lil-gui/dist/lil-gui.esm.js"
+            }
+        }
+    </script>
+    <script src="./vendor/mediapipe/camera_utils/camera_utils.js"></script>
+    <script src="./vendor/mediapipe/control_utils/control_utils.js"></script>
+    <script src="./vendor/mediapipe/drawing_utils/drawing_utils.js"></script>
+    <script src="./vendor/mediapipe/hands/hands.js"></script>
+</head>
+
+<body>
+    <div id="container"></div>
+    <video id="input_video" style="display: none;" playsinline></video>
+    <div id="info">
+        <h1>SPH Fluid Simulation</h1>
+        <p>Real-Time Fluid with Hand Tracking Interaction</p>
+        <p>Please allow camera access.</p>
+    </div>
+    <script type="module" src="main.js"></script>
+</body>
+
+</html>
